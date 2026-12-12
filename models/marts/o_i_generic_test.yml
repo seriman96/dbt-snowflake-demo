@@ -1,0 +1,21 @@
+
+version: 2
+
+models:
+    - name: order_items
+      description: "Marts model joining orders and line items"
+      columns:
+          - name: order_key
+            description: "The foreign key to the orders table"
+            tests:
+                - not_null
+
+          - name: line_nber
+            description: "The specific line item number within an order"
+            tests:
+                - not_null
+
+          - name: item_discount_amount
+            description: "Calculated using the discounted_fee macro"
+            tests:
+                - not_null      

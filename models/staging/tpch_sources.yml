@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+- name: dbtpch 
+  database: DBT_LEARNING
+  schema: DBT_DEV
+  tables:
+  - name: ORDERS
+    columns: 
+      - name: order_key
+  - name: LINEITEM  
+    columns: 
+      - name: LINEITEM_ID

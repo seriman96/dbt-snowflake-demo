@@ -1,0 +1,1 @@
+select * from {{ ref("SEED_ORDERS") }}

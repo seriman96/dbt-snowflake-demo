@@ -1,0 +1,10 @@
+sources:
+ - name: HELLO 
+   database: DBT_LEARNING
+   schema: DBT_SRC_FILES_DATA 
+   tables:
+    - name: DIM_CUSTOMER 
+    - name: DIM_DATE
+    - name: DIM_PRODUCT
+    - name: DIM_STORE
+    - name: SALES_ORDERS

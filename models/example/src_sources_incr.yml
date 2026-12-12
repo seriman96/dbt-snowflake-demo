@@ -1,0 +1,11 @@
+sources:
+ - name: tpch 
+   database: DBT_LEARNING
+   schema: DBT_DEV 
+   tables:
+    - name: SEED_ORDERS 
+    - name: SEED_REF_ORDERS
+    - name: STG_ORDERS
+    - name: MOCRO1
+    - name: V_INCR_CUSTOMER
+    - name: LINEITEM
