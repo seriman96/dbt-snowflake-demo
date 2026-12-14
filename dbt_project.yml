@@ -43,4 +43,4 @@ models:
     marts:
       +materialized: table
     staging:
-      +materialized: views    
+      +materialized: view    

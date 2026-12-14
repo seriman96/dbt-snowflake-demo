@@ -7,7 +7,7 @@ select
     orders.order_dte,
     {{ discounted_fee('line_item.extended_prce', 'line_item.discount_percentage') }} as item_discount_amount
 from 
-    {{ref('order')}} as orders
+    {{ref('stg_orders')}} as orders
 join 
     {{ref('lineitem')}} as line_item
         on orders.order_k = line_item.order_key
