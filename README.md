@@ -252,7 +252,7 @@ The Snowflake data used during the project was exported to preserve the work bey
 
 The exported data should be maintained separately from the dbt source code, with the original database and schema information documented.
 
-**Important:** Never commit Snowflake passwords, private keys, authentication tokens, or other credentials to GitHub.
+**Note** Never commit Snowflake passwords, private keys, authentication tokens, or other credentials to GitHub.
 
 ## 9. Version Control
 
